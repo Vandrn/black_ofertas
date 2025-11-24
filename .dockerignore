@@ -1,0 +1,12 @@
+# .dockerignore
+
+# Excluir el archivo sensible para que no se incluya en la imagen
+gcp-credentials.json
+
+# Archivos de la compilación local y dependencias
+node_modules
+.next
+.git
+.gitignore
+.env
+.env.local
